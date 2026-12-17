@@ -83,3 +83,22 @@ Domain controller discovery
 Secure channel verification
 
 Technical documentation
+
+
+## Supporting Screenshots
+
+### 1. Network Connectivity Test
+![Ping DC01](../screenshots/hd001-ping-dc01-success.png)
+
+### 2. DNS Resolution
+![DNS Lookup](../screenshots/hd001-dns-lookup-success.png)
+
+### 3. Domain Controller Discovery
+![Domain Controller Discovery](../screenshots/hd001-domain-controller-discovery-success.png)
+
+### 4. Secure Channel Verification
+![Secure Channel](../screenshots/hd001-domain-secure-channel-success.png)
+
+### 5. Successful Domain Authentication
+![Successful Login](../screenshots/hd001-successful-domain-user-login.png)
+
