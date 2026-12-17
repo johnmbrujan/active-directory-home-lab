@@ -85,18 +85,38 @@ This section documents simulated IT support scenarios investigated in the lab.
 
 [View HD-001: User Unable to Sign In](./help-desk-tickets/HD-001-user-unable-to-sign-in.md)
 
-## Technical Skills Demonstrated
 
-- Active Directory administration
-- Windows Server configuration
-- User and organizational unit management
-- DNS troubleshooting
-- TCP/IP networking fundamentals
-- Static IP configuration
-- Domain joining and authentication
-- Secure channel verification
-- Command-line troubleshooting
-- Technical documentation
+## Technical Skills
+
+### Systems Administration
+- Windows Server 2022
+- Active Directory Domain Services (AD DS)
+- Domain Controller Configuration
+- User Account Management
+- Organizational Unit (OU) Management
+
+### Networking
+- TCP/IP Fundamentals
+- Static IP Configuration
+- DNS Configuration and Troubleshooting
+- Internal Virtual Networking
+- Domain Controller Connectivity
+
+### IT Support & Troubleshooting
+- Windows 11 Workstation Configuration
+- Domain Authentication
+- Secure Channel Verification
+- Command-Line Diagnostics
+- Technical Documentation
+- Help Desk Ticket Management
+
+### Tools & Technologies
+- Oracle VirtualBox
+- Windows Server 2022
+- Windows 11
+- Active Directory Users and Computers
+- Command Prompt
+
 
 ## Screenshots
 
@@ -128,6 +148,26 @@ The screenshots folder contains visual documentation of the lab setup, server co
 - Practice workstation troubleshooting.
 - Expand the lab with additional users and workstations.
 
-## Project Status
 
-**Active — Continuously developing and documenting hands-on IT skills.**
+## Project Progress
+
+| Project Component | Status |
+|---|---|
+| Virtual Machine Setup | Completed |
+| Windows Server Installation | Completed |
+| Active Directory Deployment | Completed |
+| Organizational Unit Creation | Completed |
+| Domain User Account Creation | Completed |
+| Workstation Connectivity | Verified |
+| Domain Authentication | Verified |
+| HD-001 Troubleshooting Ticket | Documented |
+| HD-002 Account Lockout Simulation | Planned |
+| Group Policy Configuration | Planned |
+
+## Current Project Status
+
+**Active Development**
+
+This lab is continuously expanding as I build practical experience in IT support, Windows administration, networking, and enterprise identity management.
+
+
