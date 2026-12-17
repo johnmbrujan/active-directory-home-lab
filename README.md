@@ -1,46 +1,45 @@
-
 # Active Directory Home Lab
 
-## Enterprise Windows Server 2022 & Windows 11 Environment
+**Hands-on IT infrastructure, Windows Server administration, and help desk troubleshooting**
 
-A hands-on IT infrastructure project built with Oracle VirtualBox to practice Windows Server administration, Active Directory Domain Services (AD DS), DNS configuration, network troubleshooting, and user management.
+A virtualized enterprise-style IT environment built to develop practical skills in Active Directory, Windows Server 2022, Windows 11, DNS, networking, user management, and technical troubleshooting.
+
+---
 
 ## Project Overview
 
-The goal of this project was to build a small enterprise-style Windows environment from the ground up. I configured a Windows Server 2022 virtual machine as a domain controller and prepared a Windows 11 client machine for integration into the domain.
+This project simulates a small business IT environment using Oracle VirtualBox. It includes a Windows Server domain controller and a Windows 11 workstation connected through an isolated virtual network.
 
-This lab helped me develop practical experience with technologies and troubleshooting processes used in IT support and junior system administration roles.
+The goal is to gain hands-on experience with common IT support and system administration responsibilities.
 
 ## Lab Environment
 
 | Component | Configuration |
 |---|---|
 | Virtualization | Oracle VirtualBox |
-| Server Operating System | Windows Server 2022 Standard Evaluation |
-| Client Operating System | Windows 11 Enterprise Evaluation |
 | Domain Controller | DC01 |
-| Client Computer | PC01 |
-| Active Directory Domain | corp.example.test |
-| NetBIOS Domain | CORP |
-| Virtual Network | CorpLab (Internal Network) |
+| Server OS | Windows Server 2022 Standard Evaluation |
+| Workstation | PC01 |
+| Workstation OS | Windows 11 Enterprise Evaluation |
+| Domain | corp.example.test |
+| NetBIOS Name | CORP |
+| Virtual Network | CorpLab |
+| Network Type | Internal Network |
 
 ## Network Configuration
 
-| Device | Hostname | IPv4 Address | DNS Server |
-|---|---|---|---|
-| Domain Controller | DC01 | 192.168.50.10 | 192.168.50.10 |
-| Windows Client | PC01 | 192.168.50.20 | 192.168.50.10 |
+| Device | IP Address | DNS Server |
+|---|---|---|
+| DC01 | 192.168.50.10 | 192.168.50.10 |
+| PC01 | 192.168.50.20 | 192.168.50.10 |
 
-- Subnet Mask: 255.255.255.0
-- Network Type: VirtualBox Internal Network
+Both virtual machines operate on an isolated internal network.
 
 ## Active Directory Configuration
 
-Created the domain:
+The domain controller was configured with Active Directory Domain Services and promoted to a domain controller for `corp.example.test`.
 
-`corp.example.test`
-
-Created the following organizational units:
+### Organizational Units
 
 - IT
 - Human Resources
@@ -48,7 +47,7 @@ Created the following organizational units:
 - Sales
 - Workstations
 
-Created sample employee accounts:
+### Sample Domain User Accounts
 
 - jcarter
 - swilson
@@ -56,128 +55,64 @@ Created sample employee accounts:
 - edavis
 - djohnson
 
-## Tasks Completed
+## Completed Lab Tasks
 
+- Installed and configured Oracle VirtualBox.
+- Created an isolated internal virtual network.
 - Installed Windows Server 2022.
-- Configured an isolated VirtualBox internal network.
-- Configured a static IPv4 address on DC01.
-- Renamed the server to DC01.
+- Configured DC01 with a static IP address.
 - Installed Active Directory Domain Services.
 - Promoted DC01 to a domain controller.
-- Created the corp.example.test domain.
-- Created organizational units and sample user accounts.
-- Installed Windows 11 Enterprise on PC01.
-- Configured PC01 with a static IPv4 address and DNS.
-- Tested connectivity between PC01 and DC01.
-- Verified DNS resolution and Active Directory service records.
+- Created organizational units and sample employee accounts.
+- Installed Windows 11 on PC01.
+- Configured PC01 with a static IP address and domain DNS.
+- Verified network connectivity between PC01 and DC01.
+- Verified DNS resolution for the Active Directory domain.
+- Verified domain controller discovery.
+- Verified the workstation's domain secure channel.
+- Successfully authenticated to PC01 using a domain user account.
 
-## Troubleshooting Experience
+## Help Desk Troubleshooting
 
-### Duplicate IP Address
+This section documents simulated IT support scenarios investigated in the lab.
 
-Problem: PC01 initially had the same IP address as the domain controller.
+| Ticket | Issue | Status |
+|---|---|---|
+| HD-001 | Domain user unable to sign in | Closed — authentication verified |
+| HD-002 | Account locked out | Planned |
 
-Resolution: Assigned PC01 a unique IP address: 192.168.50.20.
+[View Help Desk Ticket Documentation](./help-desk-tickets/README.md)
 
-Result: Successfully pinged DC01 with 0% packet loss.
+[View HD-001: User Unable to Sign In](./help-desk-tickets/HD-001-user-unable-to-sign-in.md)
 
-### DNS Troubleshooting
+## Technical Skills Demonstrated
 
-Investigated DNS resolution and domain controller discovery.
-
-Verified forward DNS resolution and queried the Active Directory LDAP service record.
-
-## Skills Demonstrated
-
-- Windows Server 2022 administration
-- Active Directory Domain Services
+- Active Directory administration
+- Windows Server configuration
 - User and organizational unit management
-- DNS configuration and troubleshooting
-- IPv4 addressing and subnet masks
-- Virtual machine deployment
-- Windows 11 administration
-- Network connectivity testing
-- Technical troubleshooting and documentation
-
-## Project Status
-
-Completed: Initial server deployment, domain controller configuration, Active Directory setup, user and OU creation, and basic network/DNS validation.
-
-In Progress: Final verification of Windows 11 domain joining and domain-user authentication, followed by additional enterprise administration exercises.
-
+- DNS troubleshooting
+- TCP/IP networking fundamentals
+- Static IP configuration
+- Domain joining and authentication
+- Secure channel verification
+- Command-line troubleshooting
+- Technical documentation
 
 ## Screenshots
 
-The following screenshots document the setup, configuration, and troubleshooting of my Active Directory home lab.
+The screenshots folder contains visual documentation of the lab setup, server configuration, Active Directory deployment, workstation connectivity, domain configuration, and troubleshooting.
 
-### 1. Virtualization and Server Setup
-
-| Screenshot | Description |
-|---|---|
-| ![VirtualBox](./screenshots/01-virtualbox-installation.png) | VirtualBox installation |
-| ![DC01](./screenshots/02-dc01-configuration1.png) | Domain controller VM configuration |
-| ![DC01](./screenshots/02-dc01-configuration2.png) | Domain controller VM configuration |
-| ![DC01](./screenshots/02-dc01-configuration3.png) | Domain controller VM configuration |
-| ![Server](./screenshots/03-windows-server-installation.png) | Windows Server 2022 installation |
-
-### 2. Network Configuration
-
-| Screenshot | Description |
-|---|---|
-| ![Network](./screenshots/04-internal-network.png) | Internal network configuration |
-| ![Static IP](./screenshots/05-static-ip-configuration.png) | Static IP configuration |
-| ![IP verification](./screenshots/06-ipconfig-verification.png) | IP configuration verification |
-| ![Server name](./screenshots/07-server-name.png) | Server hostname configuration |
-
-### 3. Active Directory Configuration
-
-| Screenshot | Description |
-|---|---|
-| ![AD DS](./screenshots/08-active-directory-installation.png) | Active Directory Domain Services installation |
-| ![Domain controller](./screenshots/09-domain-controller-configuration.png) | Domain controller promotion |
-| ![Domain](./screenshots/10-domain-verification.png) | Domain verification |
-| ![OUs](./screenshots/11-organizational-units.png) | Organizational unit creation |
-
-### 4. User Account Management
-
-| Screenshot | Description |
-|---|---|
-| ![Users](./screenshots/12-employee-accounts1.png) | Employee account management |
-| ![Users](./screenshots/12-employee-accounts2.png) | Employee account management |
-| ![Users](./screenshots/12-employee-accounts3.png) | Employee account management |
-| ![Users](./screenshots/12-employee-accounts4.png) | Employee account management |
-
-### 5. Windows 11 Workstation Configuration
-
-| Screenshot | Description |
-|---|---|
-| ![Workstation](./screenshots/13-workstation-installation.png) | Windows 11 workstation installation |
-| ![Connectivity](./screenshots/14-workstation-connectivity.png) | Workstation network connectivity |
-| ![Domain join](./screenshots/15-domain-join.png) | Domain join configuration |
-| ![Workstation OU](./screenshots/15b-workstation-ou.png) | Workstation organizational unit |
-| ![Employee login](./screenshots/16-employee-login.png) | Employee domain login |
-
-### 6. Troubleshooting
-
-| Screenshot | Description |
-|---|---|
-| ![Black screen](./screenshots/troubleshooting-01-pc01-black-screen.png) | Workstation startup troubleshooting |
-| ![Resolution](./screenshots/troubleshooting-01-pc01-black-screen-success.png) | Successful workstation startup troubleshooting |
-
-
+[View All Project Screenshots](./screenshots/)
 
 ## Future Improvements
 
-- Verify successful Windows 11 domain joining and domain-user authentication.
+- Complete additional help desk ticket simulations.
+- Practice account lockout and password reset procedures.
 - Configure Group Policy Objects (GPOs).
-- Practice password resets and account lockout troubleshooting.
-- Create and manage security groups.
-- Configure shared folders and NTFS permissions.
-- Document simulated IT help-desk tickets.
-- Practice Windows Event Viewer investigations.
+- Create and test security groups and permissions.
+- Practice workstation troubleshooting.
+- Expand the lab with additional users and workstations.
 
----
+## Project Status
 
-**Project Type:** Personal IT Home Lab
-
-**Focus:** IT Support | Systems Administration | Active Directory | Networking
+**Active — Continuously developing and documenting hands-on IT skills.**
