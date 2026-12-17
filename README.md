@@ -166,7 +166,6 @@ The following screenshots document the setup, configuration, and troubleshooting
 
 
 
-
 ## Future Improvements
 
 - Verify successful Windows 11 domain joining and domain-user authentication.
