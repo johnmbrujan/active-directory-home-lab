@@ -104,6 +104,21 @@ The screenshots folder contains visual documentation of the lab setup, server co
 
 [View All Project Screenshots](./screenshots/)
 
+
+## Featured Lab Screenshots
+
+### 1. Domain Controller Configuration
+![Domain Controller Configuration](./screenshots/09-domain-controller-configuration.png)
+
+### 2. Active Directory Domain Verification
+![Domain Verification](./screenshots/10-domain-verification.png)
+
+### 3. Active Directory Organizational Units
+![Organizational Units](./screenshots/11-organizational-units.png)
+
+### 4. Successful Domain User Login
+![Successful Domain Login](./screenshots/16-employee-login.png)
+
 ## Future Improvements
 
 - Complete additional help desk ticket simulations.
