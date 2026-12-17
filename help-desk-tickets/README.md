@@ -5,6 +5,12 @@ This folder contains simulated IT support tickets created as part of my Active D
 
 Each ticket documents a technical issue, troubleshooting process, root cause, and resolution.
 
+| Ticket | Issue | Status |
+|---|---|---|
+| HD-001 | Domain user unable to sign in | Resolved |
+
+[View HD-001 Troubleshooting Documentation](./help-desk-tickets/HD-001-user-unable-to-sign-in.md)
+
 ## Ticket Categories
 
 - User account management
