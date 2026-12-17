@@ -10,7 +10,7 @@
 - Username: swilson
 - Workstation: PC01
 - Domain: CORP
-- Status: In Progress
+- Status: Closed - Successful domain authentication verified; original cause undetermined.
 
 ## Issue Description
 
