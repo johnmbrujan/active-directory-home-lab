@@ -32,7 +32,9 @@ Each ticket documents a technical issue, troubleshooting process, root cause, an
 |HD-001|Domain user unable to sign in|Resolved|
 
 
-[View HD-001 Troubleshooting Documentation](./help-desk-tickets/HD-001-user-unable-to-sign-in.md)
+[View HD-001 Troubleshooting Documentation](https://github.com/johnmbrujan/active-directory-home-lab/blob/main/help-desk-tickets/HD-001-user-unable-to-sign-in.md)
+
+
 
 
 
