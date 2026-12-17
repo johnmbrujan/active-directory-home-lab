@@ -40,21 +40,46 @@ The user receives an error message when attempting to authenticate.
 
 ## Root Cause
 
-Pending investigation.
+The initial login failure was investigated through network connectivity, DNS resolution, domain controller discovery, and secure channel verification.
+
+All diagnostic tests completed successfully. The domain user account was subsequently able to authenticate successfully.
+
+The initial login issue was not reproduced during final testing, so a definitive root cause could not be established.
 
 ## Resolution
 
-Pending investigation.
+Verified that the workstation could communicate with the domain controller and resolve the Active Directory domain.
+
+Successfully authenticated to PC01 using the domain account CORP\swilson.
 
 ## Verification
 
-Pending investigation.
+Ping to DC01: Successful
+
+DNS resolution: Successful
+
+Domain controller discovery: Successful
+
+Secure channel verification: Successful
+
+Domain user authentication: Successful
+
+Final Status
+
+Resolved — Successful domain authentication verified.
 
 ## Skills Demonstrated
 
-- Windows 11 troubleshooting
-- Active Directory authentication
-- DNS troubleshooting
-- IPv4 network configuration
-- Command-line diagnostics
-- Technical documentation
+Active Directory authentication
+
+Windows 11 troubleshooting
+
+DNS troubleshooting
+
+Network connectivity testing
+
+Domain controller discovery
+
+Secure channel verification
+
+Technical documentation
