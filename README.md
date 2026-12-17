@@ -105,9 +105,67 @@ Completed: Initial server deployment, domain controller configuration, Active Di
 
 In Progress: Final verification of Windows 11 domain joining and domain-user authentication, followed by additional enterprise administration exercises.
 
+
 ## Screenshots
 
-Screenshots documenting the lab setup, configuration, and troubleshooting are available in the [screenshots folder](./screenshots).
+The following screenshots document the setup, configuration, and troubleshooting of my Active Directory home lab.
+
+### 1. Virtualization and Server Setup
+
+| Screenshot | Description |
+|---|---|
+| ![VirtualBox](./screenshots/01-virtualbox-installation.png) | VirtualBox installation |
+| ![DC01](./screenshots/02-dc01-configuration1.png) | Domain controller VM configuration |
+| ![DC01](./screenshots/02-dc01-configuration2.png) | Domain controller VM configuration |
+| ![DC01](./screenshots/02-dc01-configuration3.png) | Domain controller VM configuration |
+| ![Server](./screenshots/03-windows-server-installation.png) | Windows Server 2022 installation |
+
+### 2. Network Configuration
+
+| Screenshot | Description |
+|---|---|
+| ![Network](./screenshots/04-internal-network.png) | Internal network configuration |
+| ![Static IP](./screenshots/05-static-ip-configuration.png) | Static IP configuration |
+| ![IP verification](./screenshots/06-ipconfig-verification.png) | IP configuration verification |
+| ![Server name](./screenshots/07-server-name.png) | Server hostname configuration |
+
+### 3. Active Directory Configuration
+
+| Screenshot | Description |
+|---|---|
+| ![AD DS](./screenshots/08-active-directory-installation.png) | Active Directory Domain Services installation |
+| ![Domain controller](./screenshots/09-domain-controller-configuration.png) | Domain controller promotion |
+| ![Domain](./screenshots/10-domain-verification.png) | Domain verification |
+| ![OUs](./screenshots/11-organizational-units.png) | Organizational unit creation |
+
+### 4. User Account Management
+
+| Screenshot | Description |
+|---|---|
+| ![Users](./screenshots/12-employee-accounts1.png) | Employee account management |
+| ![Users](./screenshots/12-employee-accounts2.png) | Employee account management |
+| ![Users](./screenshots/12-employee-accounts3.png) | Employee account management |
+| ![Users](./screenshots/12-employee-accounts4.png) | Employee account management |
+
+### 5. Windows 11 Workstation Configuration
+
+| Screenshot | Description |
+|---|---|
+| ![Workstation](./screenshots/13-workstation-installation.png) | Windows 11 workstation installation |
+| ![Connectivity](./screenshots/14-workstation-connectivity.png) | Workstation network connectivity |
+| ![Domain join](./screenshots/15-domain-join.png) | Domain join configuration |
+| ![Workstation OU](./screenshots/15b-workstation-ou.png) | Workstation organizational unit |
+| ![Employee login](./screenshots/16-employee-login.png) | Employee domain login |
+
+### 6. Troubleshooting
+
+| Screenshot | Description |
+|---|---|
+| ![Black screen](./screenshots/troubleshooting-01-pc01-black-screen.png) | Workstation startup troubleshooting |
+| ![Resolution](./screenshots/troubleshooting-01-pc01-black-screen-success.png) | Successful workstation startup troubleshooting |
+
+
+
 
 ## Future Improvements
 
